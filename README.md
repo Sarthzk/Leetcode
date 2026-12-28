@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Sarthzk/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Sarthzk/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2352-equal-row-and-column-pairs](https://github.com/Sarthzk/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Sarthzk/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sarthzk/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Sarthzk/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Sarthzk/Leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/Sarthzk/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Sarthzk/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/Sarthzk/Leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Sarthzk/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sarthzk/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sarthzk/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sarthzk/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -811,6 +813,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Sarthzk/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sarthzk/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Sarthzk/Leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/Sarthzk/Leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sarthzk/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Data Stream
 |  |
